@@ -1,0 +1,4 @@
+The first thing I noticed when comparing the statistics of ping vs traceroute was the consistency. 
+As ping is just giving the round trip time, the seperate pings were all similar in times.
+In contrast, as traceroute give the times for different hops, the times of each hop were very different.
+That being said, the times within each hop are usually around the same time similar to the ping statisitics. 
